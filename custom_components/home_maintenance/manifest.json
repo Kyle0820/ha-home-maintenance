@@ -1,0 +1,13 @@
+{
+  "domain": "home_maintenance",
+  "name": "家庭维护清单",
+  "codeowners": ["@Kyle0820"],
+  "config_flow": true,
+  "dependencies": ["camera"],
+  "documentation": "https://github.com/Kyle0820/ha-home-maintenance",
+  "integration_type": "helper",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Kyle0820/ha-home-maintenance/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

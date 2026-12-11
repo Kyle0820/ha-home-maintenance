@@ -1,0 +1,84 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "家庭维护清单",
+        "description": "选择要显示的家电耗材和电量实体，生成一个摄像头实体，可以接入 HomeKit。别名、图标、耗材总寿命在创建后的「选项」里设置。",
+        "data": {
+          "name": "名称",
+          "theme": "背景颜色",
+          "consumables": "家电耗材",
+          "batteries": "设备电量"
+        },
+        "data_description": {
+          "theme": "自动：日出后浅色、日落后深色（按 sun.sun）。",
+          "consumables": "耗材余量（%）、剩余时长，或「不足/异常」类二值传感器。按设备自动分成卡片。",
+          "batteries": "电量传感器，按电量从低到高显示。"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "家庭维护清单",
+        "menu_options": {
+          "entities": "选择实体与背景颜色",
+          "customize": "自定义名称、图标与寿命"
+        }
+      },
+      "entities": {
+        "title": "选择实体与背景颜色",
+        "data": {
+          "theme": "背景颜色",
+          "consumables": "家电耗材",
+          "batteries": "设备电量"
+        },
+        "data_description": {
+          "theme": "自动：日出后浅色、日落后深色（按 sun.sun）。",
+          "consumables": "耗材余量（%）、剩余时长，或「不足/异常」类二值传感器。按设备自动分成卡片。",
+          "batteries": "电量传感器，按电量从低到高显示。"
+        }
+      },
+      "customize": {
+        "title": "自定义",
+        "description": "选择要修改的卡片或实体。",
+        "data": {
+          "target": "卡片或实体"
+        }
+      },
+      "customize_item": {
+        "title": "自定义",
+        "description": "{target}\n\n默认显示名：{default}\n\n{life_hint}",
+        "data": {
+          "use_alias": "使用别名",
+          "alias": "别名",
+          "icon": "图标",
+          "group": "归入卡片",
+          "life": "总寿命"
+        },
+        "data_description": {
+          "use_alias": "勾选后显示下面的别名，不勾选则用默认显示名。",
+          "icon": "留空则按设备类型自动选择。",
+          "group": "默认按设备分卡片，名称以另一台设备名开头的设备（如基座）会合并过去。",
+          "life": "与实体状态同单位。填写后按「剩余 ÷ 总寿命」换算成百分比；留空则用内置值或直接显示数值。"
+        }
+      }
+    },
+    "error": {
+      "alias_required": "勾选「使用别名」时别名不能为空"
+    },
+    "abort": {
+      "no_entities": "还没有选择任何实体，请先在「选择实体与背景颜色」里添加。"
+    }
+  },
+  "selector": {
+    "theme": {
+      "options": {
+        "auto": "自动（按日出日落）",
+        "dark": "始终深色",
+        "light": "始终浅色"
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Home Maintenance",
+        "description": "Pick appliance consumable and battery entities. A camera entity is created that can be exposed to HomeKit. Aliases, icons and consumable lifetimes are set in Options after creation.",
+        "data": {
+          "name": "Name",
+          "theme": "Background",
+          "consumables": "Appliance consumables",
+          "batteries": "Device batteries"
+        },
+        "data_description": {
+          "theme": "Auto: light after sunrise, dark after sunset (uses sun.sun).",
+          "consumables": "Remaining percentage or time, or problem binary sensors (e.g. salt low). Grouped into cards by device.",
+          "batteries": "Battery sensors, shown from lowest to highest."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Home Maintenance",
+        "menu_options": {
+          "entities": "Entities and background",
+          "customize": "Custom names, icons and lifetimes"
+        }
+      },
+      "entities": {
+        "title": "Entities and background",
+        "data": {
+          "theme": "Background",
+          "consumables": "Appliance consumables",
+          "batteries": "Device batteries"
+        },
+        "data_description": {
+          "theme": "Auto: light after sunrise, dark after sunset (uses sun.sun).",
+          "consumables": "Remaining percentage or time, or problem binary sensors (e.g. salt low). Grouped into cards by device.",
+          "batteries": "Battery sensors, shown from lowest to highest."
+        }
+      },
+      "customize": {
+        "title": "Customize",
+        "description": "Pick the card or entity to change.",
+        "data": {
+          "target": "Card or entity"
+        }
+      },
+      "customize_item": {
+        "title": "Customize",
+        "description": "{target}\n\nDefault label: {default}\n\n{life_hint}",
+        "data": {
+          "use_alias": "Use alias",
+          "alias": "Alias",
+          "icon": "Icon",
+          "group": "Card",
+          "life": "Total lifetime"
+        },
+        "data_description": {
+          "use_alias": "When checked the alias below is shown, otherwise the default label.",
+          "icon": "Leave empty to pick one from the device type.",
+          "group": "Cards are per device by default; devices whose name starts with another device's name (such as a dock) are merged into it.",
+          "life": "Same unit as the entity state. Remaining ÷ lifetime gives the percentage; leave empty to use the built-in value or show the raw value."
+        }
+      }
+    },
+    "error": {
+      "alias_required": "Alias can't be empty when \"Use alias\" is checked"
+    },
+    "abort": {
+      "no_entities": "No entities selected yet. Add some under \"Entities and background\" first."
+    }
+  },
+  "selector": {
+    "theme": {
+      "options": {
+        "auto": "Auto (sunrise/sunset)",
+        "dark": "Always dark",
+        "light": "Always light"
+      }
+    }
+  }
+}
