@@ -5,9 +5,9 @@
   "config_flow": true,
   "dependencies": ["camera"],
   "documentation": "https://github.com/Kyle0820/ha-home-maintenance",
-  "integration_type": "helper",
+  "integration_type": "service",
   "iot_class": "calculated",
   "issue_tracker": "https://github.com/Kyle0820/ha-home-maintenance/issues",
   "requirements": [],
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
